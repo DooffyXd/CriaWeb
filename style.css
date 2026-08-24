@@ -1,9 +1,16 @@
-/* RESET E VARIÁVEIS */
+/* =========================================
+   RESET E CONFIGURAÇÕES GERAIS
+   ========================================= */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: 'Inter', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px; /* Evita que o menu fixo cubra o título ao rolar a página */
 }
 
 :root {
@@ -29,7 +36,9 @@ body {
     padding: 0 20px;
 }
 
-/* NAVBAR */
+/* =========================================
+   CABEÇALHO / NAVBAR
+   ========================================= */
 .navbar {
     padding: 20px 0;
     border-bottom: 1px solid var(--accent-border);
@@ -72,7 +81,9 @@ body {
     border-radius: 6px;
 }
 
-/* HERO SECTION */
+/* =========================================
+   HERO SECTION (Banner Principal)
+   ========================================= */
 .hero {
     padding: 100px 0 80px 0;
     text-align: center;
@@ -121,7 +132,9 @@ body {
     gap: 16px;
 }
 
-/* BOTÕES */
+/* =========================================
+   BOTÕES GERAIS
+   ========================================= */
 .btn {
     display: inline-block;
     padding: 14px 28px;
@@ -157,7 +170,9 @@ body {
     font-size: 1.1rem;
 }
 
-/* SERVIÇOS */
+/* =========================================
+   SEÇÃO DE SERVIÇOS
+   ========================================= */
 .services {
     padding: 80px 0;
 }
@@ -210,7 +225,9 @@ body {
     font-size: 0.95rem;
 }
 
-/* CONTATO */
+/* =========================================
+   SEÇÃO DE CONTATO
+   ========================================= */
 .contact {
     padding: 80px 0;
 }
@@ -236,7 +253,9 @@ body {
     margin-right: auto;
 }
 
-/* FOOTER */
+/* =========================================
+   FOOTER (Rodapé)
+   ========================================= */
 footer {
     padding: 30px 0;
     text-align: center;
@@ -245,7 +264,9 @@ footer {
     border-top: 1px solid var(--accent-border);
 }
 
-/* RESPONSIVIDADE */
+/* =========================================
+   RESPONSIVIDADE (Celulares e Tablets)
+   ========================================= */
 @media (max-width: 768px) {
     .hero h1 {
         font-size: 2.1rem;
@@ -259,4 +280,18 @@ footer {
     .btn {
         width: 100%;
     }
+}
+
+/* =========================================
+   ANIMAÇÕES DE SCROLL (Para o JS)
+   ========================================= */
+.hidden {
+    opacity: 0;
+    transform: translateY(30px); 
+    transition: all 0.8s ease-out;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
 }
